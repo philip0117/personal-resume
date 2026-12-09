@@ -214,9 +214,3 @@ body {
   border: 2px solid #bfdbfe;
   flex-shrink: 0;
 }
-/* 測試用樣式（稍後會用 git revert 還原） */
-.site-footer {
-  background-color: #ff69b4;
-  color: #ffffff;
-  font-weight: 700;
-}
