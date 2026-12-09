@@ -214,3 +214,25 @@ body {
   border: 2px solid #bfdbfe;
   flex-shrink: 0;
 }
+/* 版本 B：技能標籤雲 */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.skill-tag {
+  background-color: #eff6ff;
+  color: var(--accent-color);
+  border: 1px solid #bfdbfe;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-tag:hover {
+  transform: scale(1.06);
+  background-color: #dbeafe;
+}
