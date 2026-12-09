@@ -1,10 +1,10 @@
 :root {
-  --bg-color: #f6f8fb;
-  --surface-color: #ffffff;
-  --text-color: #1e293b;
-  --muted-color: #64748b;
+  --bg-color: #bad2f5;
+  --surface-color: #f8f898;
+  --text-color: #171d27;
+  --muted-color: #070a0e;
   --accent-color: #2563eb;
-  --accent-hover: #1d4ed8;
+  --accent-hover: #cc8fed;
   --border-color: #e2e8f0;
 }
 
@@ -205,4 +205,12 @@ body {
   .section-block {
     padding: 1.25rem;
   }
+}
+ .avatar-img {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #bfdbfe;
+  flex-shrink: 0;
 }
